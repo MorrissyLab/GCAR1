@@ -13,8 +13,8 @@
 3. spatial transcriptomic data (Visium HD)
    - [GSE282057](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE282057): Raw and processed VisiumHD spatial gene expression data -- Raw and processed data include fastq files and SpaceRanger output respectively, for 4 samples.
 
-5. whole genome & transcriptomic data (WGS & WTS)
-   - [EGAS50000001696](https://ega-archive.org/studies/EGAS50000001696): Whole genome and transcriptome sequencing data and deep sequencing panel data (accession number generation _in progress_)
+5. targeted deep sequencing data (gene fusion panel - deep amplicon seq)
+   - [EGAS50000001696](https://ega-archive.org/studies/EGAS50000001696): Raw data (.fastq.gz) of ASPSCR1-TFE3 gene fusion panel deep amplicon sequencing data -- 2 samples (paired-end)
 
 - All other data are included in the main text, the Supplementary Information or are available from the authors, as are unique reagents used in this article. Source data (including the raw numbers for charts and graphs) are available in the Source Data file whenever possible. Source data are provided in this paper.
 
