@@ -5,6 +5,9 @@
 
   > _"We developed a GPNMB(glycoprotein non-metastatic B)-targeting CAR T therapy called GCAR1 that shows activity against patient-matched cells, organoids and xenograft models."_
 
+- Publication 1: "GPNMB-directed CAR T cell therapy against MiT/TFE-family fusion-driven solid tumors" ([Nature Cancer 2026](https://www.nature.com/articles/s43018-026-01194-3))
+- Publication 2: _(submission/review in progress)_
+
 ---
 ## Data deposition
 1. single-cell transcriptomic data (scRNA & TCR-seq)
