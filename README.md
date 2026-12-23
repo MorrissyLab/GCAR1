@@ -1,10 +1,8 @@
 # GCAR1 (GPNMB-targeting CAR T therapy)
 
-
-- Study Title: "Development and first-in-human CAR T therapy against the pathognomonic MiT-fusion driven protein GPNMB" (_manuscript submitted_)
-
   > _"We developed a GPNMB(glycoprotein non-metastatic B)-targeting CAR T therapy called GCAR1 that shows activity against patient-matched cells, organoids and xenograft models."_
 
+- Preprint: "Development and first-in-human CAR T therapy against the pathognomonic MiT-fusion driven protein GPNMB" ([medRxiv 2025](https://www.medrxiv.org/content/10.1101/2025.02.26.24319604v1))
 - Publication 1: "GPNMB-directed CAR T cell therapy against MiT/TFE-family fusion-driven solid tumors" ([Nature Cancer 2026](https://www.nature.com/articles/s43018-026-01194-3))
 - Publication 2: _(submission/review in progress)_
 
