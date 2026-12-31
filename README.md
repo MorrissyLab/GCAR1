@@ -10,8 +10,9 @@ Published protocols:
 - [spatial] "Visium HD Spatial Gene Expression Protocol: Library Preparation, Sequencing, and Analysis" ([protocols.io 2026](https://www.protocols.io/view/visium-hd-spatial-gene-expression-protocol-library-bp2l6okd1lqe/v1))
 
 ---
-- Publication 1: "GPNMB-directed CAR T cell therapy against MiT/TFE-family fusion-driven solid tumors" ([Nature Cancer 2026](https://www.nature.com/articles/s43018-026-01194-3))
-- Publication 2: _(submission/review in progress)_
+Publications:
+- "GPNMB-directed CAR T cell therapy against MiT/TFE-family fusion-driven solid tumors" ([Nature Cancer 2026](https://www.nature.com/articles/s43018-026-01194-3))
+- "First-in-human GPNMB-directed CAR T-cell therapy in a patient with metastatic alveolar soft-part sarcoma" _(under review)_
 
 ---
 ## Data deposition
