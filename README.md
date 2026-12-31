@@ -31,16 +31,18 @@ Publications:
 ---
 ## Sub-directory / Code description
 ### 01_Single_cell/
-   - `<00_cellranger.sh>`: code to generate _Cell Ranger_ output (from FASTQ files)
-   - `01_GEX_scRNA/`: includes analysis & visualization codes ---
-      - `<01_Seurat.R>`: scRNA-seq data analysis using _Seurat_'s built-in functions
-      - `<02_SCimilarity.py>`: cell-level cell type annotation using _SCimilarity_'s built-in model & relevant visualization codes
-      - `<02a_calc_minDistScore.R>`: function to calculate the "cluster label score" (See _Methods_ in the manuscript)
-      - `<02b_sum_propCell_exprGCAR.R>`: visualization code for [Supplementary Figure #10]
-   - `02_VDJ_scTCR/`: includes analysis & visualization codes ---
-      - `<01_scRepertoire.R>`: scTCR-seq data analysis using _scRepertoire_
-   - `<mycolours_GCAR.R>`: main colour palette used in the manuscript figures
-   - `<ref/GCAR.fa>`: FASTA file used to generate our 'customized' reference for the _Cell Ranger_ run
+   - `./00_cellranger.sh`: code to generate _Cell Ranger_ output (from FASTQ files)
+   - `./01_GEX_scRNA/`: includes analysis & visualization codes ---
+      - `./01_Seurat.R`: scRNA-seq data analysis using _Seurat_ built-in functions
+      - `./02_SCimilarity.py`: cell-level cell type annotation using _SCimilarity_'s built-in model & relevant visualization codes
+      - `./02a_calc_minDistScore.R`: function to calculate the "cluster label score" (See _Methods_ in the manuscript)
+      - `./02b_sum_propCell_exprGCAR.R`: visualization code for [Supplementary Figure #10]
+      - `./ASPS02_GCAR_plots.R`: visualization code used for the Patient [ASPS-02] - published in Nature Cancer 2026 (as listed above)
+      - `./ASPS02_preprocessing_QC_Integration_clustering.R`: scRNA-seq data analysis code used for the the Patient [ASPS-02] - published in Nature Cancer 2026 (as listed above)
+   - `./02_VDJ_scTCR/`: includes analysis & visualization codes ---
+      - `./01_scRepertoire.R`: scTCR-seq data analysis using _scRepertoire_
+   - `./mycolours_GCAR.R`: main colour palette used in the manuscript figures
+   - `./ref/GCAR.fa`: FASTA file used to generate our 'customized' reference for the _Cell Ranger_ run
 
 ### 02_Visium_HD/
    - `<02_analysis/01_cnmf_prep.R>`: Produce the count matrix, metadata table, and list of over-dispersed genes necessary for cNMF. 
