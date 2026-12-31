@@ -3,6 +3,13 @@
   > _"We developed a GPNMB(glycoprotein non-metastatic B)-targeting CAR T therapy called GCAR1 that shows activity against patient-matched cells, organoids and xenograft models."_
 
 - Preprint: "Development and first-in-human CAR T therapy against the pathognomonic MiT-fusion driven protein GPNMB" ([medRxiv 2025](https://www.medrxiv.org/content/10.1101/2025.02.26.24319604v1))
+
+---
+Published protocols:
+- [single-cell] "Single-Cell GEX and VDJ (TCR) Sequencing Protocol: Library Preparation, Sequencing, and Analysis" ([protocols.io 2026](https://www.protocols.io/view/single-cell-gex-and-vdj-tcr-sequencing-protocol-li-yxmvmdoebv3p/v1))
+- [spatial] "Visium HD Spatial Gene Expression Protocol: Library Preparation, Sequencing, and Analysis" ([protocols.io 2026](https://www.protocols.io/view/visium-hd-spatial-gene-expression-protocol-library-bp2l6okd1lqe/v1))
+
+---
 - Publication 1: "GPNMB-directed CAR T cell therapy against MiT/TFE-family fusion-driven solid tumors" ([Nature Cancer 2026](https://www.nature.com/articles/s43018-026-01194-3))
 - Publication 2: _(submission/review in progress)_
 
