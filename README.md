@@ -45,10 +45,14 @@ Publications:
    - `./ref/GCAR.fa`: FASTA file used to generate our 'customized' reference for the _Cell Ranger_ run
 
 ### 02_Visium_HD/
-   - `<02_analysis/01_cnmf_prep.R>`: Produce the count matrix, metadata table, and list of over-dispersed genes necessary for cNMF. 
-   - `<02_analysis/02_cnmf_init.sh>`: Slurm script that, (1) Prepares the data for MosaicMPI factorization, (2) Submits another Slurm script to facilitate parallelized data factorization, (3) Factorization post-processing, and (4) Submits another Slurm script to create spatial plots.
-   - `<02_analysis/03_cnmf_factorize.sh>`: Slurm script that parallelizes the factorization of the prepared data across N jobs, where N is 500 in the current script.
-   - `<02_analysis/04_cnmf_usage_plots.sh>`: Slurm script that submits jobs to produce spatial plots (usage, gene expression, HE) for each rank ran.
-   - `<02_analysis/05_plots.py>`: Python file that enables the creation of the spatial plots. Please note that the top of the file contains some arguments that can be enabled/disabled or modified to produce the desired plots.
-   - `<02_analysis/06_pdfcombine.py>`: Python file that combines all spatial usage plots generated into one master PDF file. We recommend that reviewers look to the low-resolution versions of the spatial plots due to the file size of the PDF-based images, which may crash common PDF viewers due to the immense memory needed to open the file.
-   - `</02_analysis/07_cnmf_hd_analysis.R>`: Includes code blocks to reproduce each figure supporting the spatial data analysis results. Please note, that an initial function has been added to facilitate the loading of the Seurat objects and cNMF usage results of the primary, biopsy cores, and xenograft samples for easy reproducibility. This data can be found in the GitHub as “.rds” files under the `<./02_Visium_HD/04_datasets>`. However, all the data and code necessary to reproduce all the figures from scratch have also been provided, with data uploaded to GEO and the code in this GitHub.
+   - `./01_probe_design/probe_creation.py`: code used to create and design probes
+   - `./02_analysis/`: includes analysis codes
+      - `./01_spaceranger.sh`: spatial data pre-analysis using _spaceranger_ built-in functions
+      - `./02_cnmf_prep/ASPS-02_cnmf_prep.R`: Produce the count matrix, metadata table, and list of over-dispersed genes necessary for cNMF
+      - `./03_cnmf_init/ASPS-02_cnmf_init.sh`: Slurm script that, (1) Prepares the data for MosaicMPI factorization, (2) Submits another Slurm script to facilitate parallelized data factorization, (3) Factorization post-processing, and (4) Submits another Slurm script to create spatial plots
+      - `./04_cnmf_factorize.sh`: Slurm script that parallelizes the factorization of the prepared data across N jobs, where N is 500 in the current script
+      - `./05_cnmf_usage_plots.sh`: Slurm script that submits jobs to produce spatial plots (usage, gene expression, HE) for each rank ran
+      - `./06_plots.py`: Python file that enables the creation of the spatial plots. Please note that the top of the file contains some arguments that can be enabled/disabled or modified to produce the desired plots.
+      - `./07_cnmf_hd_analysis/ASPS-02_Script.R`: Includes code blocks to reproduce each figure supporting the spatial data analysis results. Please note, that an initial function has been added to facilitate the loading of the Seurat objects and cNMF usage results of the primary, biopsy cores, and xenograft samples for easy reproducibility. This data can be found in the GitHub as “.rds” files under the `02_Visium_HD/03_datasets/`. However, all the data and code necessary to reproduce all the figures from scratch have also been provided, with data uploaded to GEO and the code in this GitHub.
+   - `./03_datasets/`: includes relevant datasets, respectively
+   
